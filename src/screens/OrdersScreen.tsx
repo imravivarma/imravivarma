@@ -1,0 +1,10 @@
+import react from 'react'
+import { View, Text } from 'react-native'
+
+export default function OrdersScreen() {
+  return (
+    <View style={{ padding: 20 }}>
+      <Text>Orders Screen</Text>
+    </View>
+  )
+}       

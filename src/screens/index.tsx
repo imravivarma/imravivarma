@@ -1,5 +1,6 @@
 import React from 'react';
 import {Text, View, StyleSheet} from 'react-native';
+import Debouncing from './debouncing';
 
 const styles = StyleSheet.create({
   center: {
@@ -25,6 +26,7 @@ const index = () => {
       <Greeting name="Rexxar" />
       <Greeting name="Jaina" />
       <Greeting name="Valeera" />
+      <Debouncing />
     </View>
   );
 };
